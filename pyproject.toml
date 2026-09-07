@@ -1,7 +1,7 @@
 [project]
 name = "llm"
 version = "0.1.0"
-description = "LLM from scratch, step by step — theory interleaved with tested code, from a learning journey"
+description = "Reimplementing GPT-OSS from scratch, step by step — theory interleaved with tested code"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
