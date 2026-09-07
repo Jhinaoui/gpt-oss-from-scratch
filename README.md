@@ -12,6 +12,8 @@ release of notebooks. New releases roughly bi-weekly.
 - `phase_1_dense_transformer/`
   - `phase_1_theory.pdf` — theory and equations for the phase
   - `week_1_attention_rope/` — causal multi-head attention, RoPE
+  - `week_2_rmsnorm_mlp_block/` — RMSNorm, the gated MLP (SwiGLU), and the
+    pre-norm transformer block that wires all four pieces together
 - `handbook/`
   - `theory_handbook.pdf` — the complete theory and equations handbook
     (all phases + appendices); each phase folder carries just its chapter
